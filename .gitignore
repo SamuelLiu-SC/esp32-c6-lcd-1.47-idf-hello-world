@@ -1,0 +1,16 @@
+# ESP-IDF build artifacts
+build/
+managed_components/
+dependencies.lock
+
+# Generated configuration backups
+sdkconfig.old
+sdkconfig.bak
+
+# Local editor/tooling settings
+.vscode/
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db
