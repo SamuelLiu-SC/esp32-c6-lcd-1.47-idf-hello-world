@@ -5,6 +5,10 @@ Minimal ESP-IDF project for the Waveshare `ESP32-C6-LCD-1.47` board that initial
 - `Hello`
 - `World`
 
+
+![Logo](images/9802cac7-b43f-4252-8037-f632462de7f7.jpeg)
+
+
 ## Hardware
 
 - Board: Waveshare `ESP32-C6-LCD-1.47` (non-touch)
