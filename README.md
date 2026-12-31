@@ -8,6 +8,9 @@ Minimal ESP-IDF project for the Waveshare `ESP32-C6-LCD-1.47` board that initial
 
 ![Logo](images/9802cac7-b43f-4252-8037-f632462de7f7.jpeg)
 
+3D clock version: 
+![Logo](images/b379909d-610e-4665-80d7-3622098bad63.jpeg)
+
 
 ## Hardware
 
